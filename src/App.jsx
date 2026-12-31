@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from "react";
 // Photos: put them in the public/photos/ folder, named 1.jpg, 2.jpg, 3.jpg and 4.jpg. You don't need to change any code
 // ===== EDIT THESE =====
 const HER = "Kukie🐱";
-const ME = "Chetan";
+const ME = "Chetan😁";
 // Put your photos in the public/photos folder with these names
 const PHOTOS = ["/photos/1.jpeg", "/photos/2.jpeg", "/photos/3.jpeg", "/photos/4.jpeg"];
 const WISHES = ["A smile to reach you every day", "Peace in every single day", "Every dream of yours coming true"];
